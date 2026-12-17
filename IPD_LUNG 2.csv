@@ -1,0 +1,755 @@
+slide_id,case_id,label,Age/Sex,Diagnosis,SITE/LOCATION,IHC,CK7,CK20,TTF1,Napsin A,p40
+IN Lungs-0001,IN Lungs-0001,SQUAMOUS,50/M,"Features are consistent with non small cell carcinoma. A morphology favours squamous cell carcinoma. Suggested IHC with TTF1,Napsin & p40.", Left Lung Lower Lobe,"TTF1  -  Negative in the tumor cells
+Napsin  -  Negative in the tumor cells
+P40  -  Positive in the tumor cells",,,0,0,1
+IN Lungs-0002,IN Lungs-0002,ADENO,54/M,Features are consistant with plumonary adenocarcinoma(solid & signet ring cell morphology),Bronchial biopsy,,,,,,
+IN Lungs-0003,IN Lungs-0003,ADENO,64/M,"Features are consistant with Adenocarcinoma Suggested IHC with ck7, ck20,TTF1 & Napsin for further categorization",Right upper lobe mass,"CK7-Positive
+CK20-Negative
+TTF1-Positive
+Napsin A-Positive",1,0,1,1,
+IN Lungs-0004,IN Lungs-0004,ADENO,37/F,"features are consistent with adenocarcinoma suggested IHC with ck7,ck20,TTF1 & Napsin for further categorization",Right lung upper lobe mass,"TTF1  -  Positive in lesional cells
+Napsin A  -  Positive in lesional cells
+CK7  -  Positive in lesional cells
+CK20  -  Negative",1,0,1,1,
+IN Lungs-0005,IN Lungs-0005,ADENO,55/M,"features are consistant with non small cell carcinoma,morphology favours Adenocarcinoma
+Suggested IHC with ck7, ck20,TTF1 & Napsin for further categorization",Left lung lower lobe lesion,"TTF1-Positive in lesional cells
+Napsin – Positive in lesional cells
+ck7-Positive in lesional cells
+ck20-Negative",1,0,1,1,
+IN Lungs-0007,IN Lungs-0007,ADENO,43/M,features are consistent with non small cell carcinoma. A possibility of pulmonary adenocarcinoma is favoured.,Left upper lobe lung mass,"Pancytokeratin-diffusly positive in the lesional cells
+TTF1-Positive in scattered lesional cells
+Napsin A-Negative
+ALK(D5F3 clone, ventana)-Negative
+CD34-Negative in the lesional cellsbut positive in the vessels
+ERG-Negativein the leisonal cells but positive in the vessels
+",,,1,0,
+IN Lungs-0008,IN Lungs-0008,ADENO,47/M,"features are suggestive of non small cell carcinoma, morphology favours, papillary adenocarcinoma, suggested IHC with TTF1 and Napsin",Left lung lesion,"TTF1-Positive
+Napsin-Positive",,,1,1,
+IN Lungs-0013,IN Lungs-0013,SQUAMOUS,65/M,"Features are consistent with Non Small Cell Lung Carcinoma, morphology favours Squamous
+Cell Carcinoma.",Right Upper Lobe Mass,,,,,,
+IN Lungs-0014,IN Lungs-0014,ADENO,58/F,"Features are consistent with Non Small Cell Lung Carcinoma, morphology favours
+Adenocarcinoma", Left Upper lobe mass,,,,,,
+IN Lungs-0019,IN Lungs-0019,ADENO,43/F,"Features are consistent with non small cell carcinoma, lung, favoring adenocarcinoma.",Upper lobe mass,,,,,,
+IN Lungs-0020,IN Lungs-0020,ADENO,79/M,"Features are consistent with Adenocarcinoma (Lepidic, Acinar and Papillary Pattern).", Right Lung,,,,,,
+IN Lungs-0027,IN Lungs-0027,SQUAMOUS,60/F,"Features are consistent with Non Small Cell Lung Carcinoma, morphology favours Sequamous
+Cell Carcinoma with Colonization by Fungi (Zygomycetes Species)","Lung,lower lobe,left side",,,,,,
+IN Lungs-0028,IN Lungs-0028,SQUAMOUS,73/M,"Features are consistent with Non Small Cell Carcinoma, Lung. Morphology favoring Squamous cell carcinoma",Right Upper Lobe Lung Mass,"TTF 1 – Positive in lesional cells
+Napsin - Positive in lesional cells
+P40 – Negative in lesional cells",,,1,1,0
+IN Lungs-0031,IN Lungs-0031,ADENO,50/F,Features are consistent with non small cell carcinoma morphologically adenocarcioma,lung,,,,,,
+IN Lungs-0034,IN Lungs-0034,ADENO,60/M,Features are consistent with adenocarcinoma.,left upper lobe lesion,,,,,,
+IN Lungs-0038,IN Lungs-0038,ADENO,55/F,"Correlating morphology with IHC results, features are consistent with pulmonary Adenocarcinoma",Left lung lesion,"TTF1-Positive in the lesional cells
+Napsin- positive in the lesional cells 
+p40-Negative in the lesional cells.",,,1,1,0
+IN Lungs-0040,IN Lungs-0040,ADENO,46/F,Features are consistent with pulmonary adenocarcinoma,Right lung,"TTF1-Positive
+Napsin-Positive
+p40-Negative
+Pan Ck -Positive
+",,,1,1,0
+IN Lungs-0041,IN Lungs-0041,SQUAMOUS,50/M,Features are consistent with squomous cell carcinoma,left apical lung lesion,"TTF1-Negative
+Napsin-Negative
+p40-Positive",,,0,0,1
+IN Lungs-0045,IN Lungs-0045,ADENO,31/F,"Correlating morphology with IHC results, Features are consistent with “metastatic Adinocarcinoma of lung”",EUS Guided biopsy mediastinal lymph node,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0046,IN Lungs-0046,SQUAMOUS,55/M,Features are consistent with squomous cell carcinoma,Lung,"TTF1-Negative in the lesional cells
+Napsin-Negative in the lesional cells
+p40-Positive in the lesional cells",,,0,0,1
+IN Lungs-0047,IN Lungs-0047,ADENO,59/M,"Correlating morphology with IHC results, Features are consistent with Pleural involvement by pulmonary Adenocarcinoma",Left Massive pleaural effusion,"TTF1-Positive in the lesional cells 
+Napsin-Negative in the lesional cells 
+p40-Negative in the lesional cells 
+Calretinin-Negative in the lesional cells 
+",,,1,0,0
+IN Lungs-0048,IN Lungs-0048,ADENO,59/M,"Features are consistent with non small cell carcinoma , lung, features favours adenocarcinoma(lepidic,micropapillary ulnar patterns)","uptake lower lobe,LUNG",,,,,,
+IN Lungs-0049,IN Lungs-0049,SQUAMOUS,85/M,Features are consistent with poorly differentiated lung carcinoma possibly squamous cell carcinoma,Right lung lesion,,,,,,
+IN Lungs-0051,IN Lungs-0051,SQUAMOUS,71/M,"Features are consistent with non small cell lung Cancer, morphologically favours squamous cell carcinoma",left lung,,,,,,
+IN Lungs-0052,IN Lungs-0052,ADENO,60/M,Features are consistent with pulmonary adenocarcinoma,Right lower lobe lung mass,"TTF1-Positive in the lesional cells
+Napsin-Positive in the Lesional cells
+P40-Negative",,,1,1,0
+IN Lungs-0054,IN Lungs-0054,SQUAMOUS,66/M,"Features are consistent with a non small cell carcinoma, lung, features favoring squamous cell carcinoma",right upper lobe,"TTF 1 – Negative in lesional cells 
+Napsin – Negative in lesional cells 
+P40 – Positive in lesional cells ",,,0,0,1
+IN Lungs-0058,IN Lungs-0058,ADENO,35/F,Features are consistent with pulmonary adenocarcinoma,Right lung lower lobe,,,,,,
+IN Lungs-0061,IN Lungs-0061,SQUAMOUS,48/M,"Features are consistent with Squamous Cell Carcinoma in a known case of Carcinoma Anal
+Canal.",left upper lobe mass,,,,,,
+IN Lungs-0063,IN Lungs-0063,ADENO,70/M,Features are consistent with invasive mucinous adenocarcinoma,Left lung lesion,"CK7: Positive in the lesional cells
+CK20: Negative
+TTF1: Negative in the lesional cells
+Napsin: Negative in the lesional cells",1,0,0,0,
+IN Lungs-0064,IN Lungs-0064,SQUAMOUS,72/M,Features are consistent with metastatic squamous cell carcinoma in a known case lung carcinoma,Left supraclavicular lymph node,"TTF1-Negative
+Napsin: Negative
+p40-Positive",,,0,0,1
+IN Lungs-0065,IN Lungs-0065,ADENO,57/F,Features are consistent with Mucinous adenocarcinoma,Right lung mass,,,,,,
+IN Lungs-0066,IN Lungs-0066,ADENO,65/M,Features are consistent with non small cell carcinoma of lung morphology favours Adenocarcinoma,Right lung lesion,,,,,,
+IN Lungs-0069,IN Lungs-0069,SQUAMOUS,68/M,"Features are consistent with non small cell carcinoma of lung morphology favours, squamous cell carcinoma.",Left upper lobe B3 Segment mass,,,,,,
+IN Lungs-0073,IN Lungs-0073,ADENO,70/F,Features are consistent with pulmonary adenocarcinoma(Lepidic + acinal pattern),Right lung mass,"TTF1- Nuclear positive
+Napsin-Cytoplasmic granular positive
+p40-Negative",,,1,1,0
+IN Lungs-0075,IN Lungs-0075,ADENO,68/M,"correlating morphology with IHC results, features are consistent with “pulmonary adenocarcinoma”",Left lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0077,IN Lungs-0077,ADENO,73/M,Features are consistent with Mucinous adenocarcinoma probably of lung,Lung biopsy,"TTF1-Negative
+Napsin A- Negative
+CK7-Positive
+ck20-Negative
+CDX2-Negative
+SATB2-Negative",1,,0,0,
+IN Lungs-0078,IN Lungs-0078,ADENO,73/F,Features are consistent with Lepidic Adenocarcinoma,left lower lobe,"ck7-Positive
+TTF1-Positive
+Napsin-Positive
+ck20-Negative
+",1,0,1,1,0
+IN Lungs-0081,IN Lungs-0081,SQUAMOUS,60/M,Features are suggestive of squamous cell carcinoma,Right hilar lung mass,,,,,,
+IN Lungs-0082,IN Lungs-0082,SQUAMOUS,55/M,Features are consistent with squomous cell carcinoma of lung,Right Upper Lobe Lung Mass,"TTF1-Negative
+Napsin-Negative
+p40-Positive",,,0,0,1
+IN Lungs-0085,IN Lungs-0085,ADENO,50/M,Features are suggestive of Adenocarcinoma,Right lung,,,,,,
+IN Lungs-0086,IN Lungs-0086,ADENO,57/M,Features are consistent with pleural involvement by carcinoma morphologically adenocarcinoma,Parietal pleura right lung,,,,,,
+IN Lungs-0088,IN Lungs-0088,ADENO,61/M,Features are consistent with Residual/Reccurence in a priviously diagnosed case of adenocarcinoma lung,Lung biopsy,,,,,,
+IN Lungs-0089,IN Lungs-0089,SQUAMOUS,63/M,Features are consistent with Non small cell carcinoma possibly squomous cell carcinoma,Right lung lesion,,,,,,
+IN Lungs-0090,IN Lungs-0090,ADENO,55/F,Features are consistent with pulmonary iinvasive mucinous adenocarcinoma,Right lower lobe lung mass,"TTF1-Positive in the lesional cells 
+Napsin-Positive in the lesional cells
+ck7-Positive in the lesional cells",1,,1,1,
+IN Lungs-0092,IN Lungs-0092,ADENO,57/M,Features are consistent with pulmonary adenocarcinoma[lepidic+acinar pattern],"Upper lobe lung lesion,Right","TTF1-Nuclear positivity in the lesional cells
+Napsin-Cytoplastic granular positivity in the lesional cells
+P40:Negative",,,1,1,0
+IN Lungs-0096,IN Lungs-0096,ADENO,62/F,Features are consistent Invasive mucosine adenocarcinoma,Right upper lobe mass,"TTF 1 – Diffuse nuclear positive in tumour cells
+Napsin A – Patchy cytoplasmic positive in tumour cells
+P40 – Negative positive in tumour cells",,,1,1,0
+IN Lungs-0101,IN Lungs-0101,ADENO,77/F,"Features are consistent with non-small cell carcinoma of lung, favours Adenocarcinoma",pleural thickering mass,,,,,,
+IN Lungs-0102,IN Lungs-0102,ADENO,61/M,Features are consistent with non-small cell carcinoma Morphologically Adenocarcinoma,Left lung mass biopsy,,,,,,
+IN Lungs-0105,IN Lungs-0105,ADENO,46/F,"Features are consistent with mucinous Adenocarcinoma, lepidic pattern",Lung biopsy,,,,,,
+IN Lungs-0107,IN Lungs-0107,ADENO,71/F,Features are consistent with invasive mucinous adenocarcinoma,left lung mass,,,,,,
+IN Lungs-0109,IN Lungs-0109,ADENO,43/F,Features are consistent with pleural involvement by pulmonary adenocarcinoma,pleural biopsy,"TTF1-Positive
+Napsin A – Positive (Cytoplasmic expression) in the tumor cells
+p40-Cytoplasmic expression in the tumor cells (Non Specific)",,,1,1,
+IN Lungs-0110,IN Lungs-0110,ADENO,72/M,Features are consistent with Residual/Recurrence Adenocarcinoma in a diagnosed and treated case of carcinoma lung.,Lung mass,,,,,,
+IN Lungs-0116,IN Lungs-0116,ADENO,46/F,Features are consistent with Mucinous adenocarcinoma(Lepidic pattern),Right lung biopsy,,,,,,
+IN Lungs-0118,IN Lungs-0118,ADENO,50/F,"Features are consistent with non-small cell carcinoma Morphologically Adenocarcinoma
+Specimen from right hilar mass & left LL nodules",Right hilar lung mass,,,,,,
+IN Lungs-0121,IN Lungs-0121,ADENO,70/F,Features are consistent with Adenocarcinoma,Left upper lobe lesion,,,,,,
+IN Lungs-0122,IN Lungs-0122,ADENO,67/F,"Features are consistent with 
+Lung mass biopsy: Non small cell carcinoma of lung , morphology favours Adenocarcinoma
+ ",Lung mass right side & Mediastinal lymph node,,,,,,
+IN Lungs-0123,IN Lungs-0123,ADENO,41/M,Features are consistent with Adenocarcinoma,Apical segment of upper lobe right lung,,,,,,
+IN Lungs-0126,IN Lungs-0126,SQUAMOUS,60/M,Features are consistent with Non small cell lung carcinoma. Morphology favours squamous cell carcinoma,Bronchial biopsy,,,,,,
+IN Lungs-0129,IN Lungs-0129,ADENO,50/F,Features are consistent with Adenocarcinoma,Right lung mass,"TTF1-Positive in the lesional cells
+Napsin A- Positive in the lesional cells",,,1,1,
+IN Lungs-0130,IN Lungs-0130,ADENO,59/F,Features are consistent with suspicious of Adenocarcinoma,Right upper lobe of lung,"TTF1-Positive in the cells
+Napsin A-Positive in the cells",,,1,1,
+IN Lungs-0131,IN Lungs-0131,ADENO,55/F,Features are consistent with Pulmonary Adenocarcinoma,Right upper lobe mass,"CK7-Positive in the lesional cells
+ck20-Negative in the lesional  cells
+TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+p40-Negative in the lesional cells",1,0,1,1,0
+IN Lungs-0135,IN Lungs-0135,SQUAMOUS,54/M,Features are consistent with squamous cell carcinoma possibility of metastatic carcinoma is favoured,Left upper lobe lung mass,"TTF1-Negative in the lesional cells
+p40-Positive in the lesional cells
+p16-Positive in the lesional cells",,,0,,1
+IN Lungs-0139,IN Lungs-0139,ADENO,45/F,Features are consistent with Adenocarcinoma,Right upper lobe ,"TTF1-Negative in the lesional cells 
+Napsin A-Negative in the lesional cells
+p40-Negative in the lesional cells",,,0,0,0
+IN Lungs-0141,IN Lungs-0141,ADENO,62/F,Features are consistent with Reccurent / Residual malignancy in a known case of Adenocarcinoma,Right lung mass,,,,,,
+IN Lungs-0142,IN Lungs-0142,ADENO,52/M,Features are consistent with Pulmonary Adenocarcinoma,Lung mass,"TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+p40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0145,IN Lungs-0145,SQUAMOUS,45/F,Features are consistent with Metastasis squamous cell carcinoma in a known case of carcinoma post cricoid,Lung biopsy,,,,,,
+IN Lungs-0147,IN Lungs-0147,SQUAMOUS,55/M,"Features are consistent with Non small cell carcinoma, Favours Adeno squamous carcinoma",Lung biopsy,"TTF1-Positive in granular area, negative in solid areas
+Napsin-Positive in granular area, negative in solid area
+p40-patchy positivity in solid area, negative in granular area
+ALK(D5F3,Ventanna)-Negative in tumor cells
+PDL1(clone SP-263, ventanna)-weak to moderate",,,1,1,1
+IN Lungs-0148,IN Lungs-0148,SQUAMOUS,60/M,Features are consistent with squamous cell carcinoma(possibly metastatic) in a known case of carcinoma lower lip,Right lung mass,,,,,,
+IN Lungs-0149,IN Lungs-0149,SQUAMOUS,71/M,Features are consistent with non small cell carcinoma morphologically squamous cell carcinoma,Right lung biopsy,"P40- Diffuse strong nuclear positivity
+TTF1-Negative
+Napsin-Negative",,,0,1,0
+IN Lungs-0150,IN Lungs-0150,ADENO,58/F,Features are consistent with Adenocarcinoma of lung,Lung biopsy,"TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0152,IN Lungs-0152,ADENO,58/M,Features are consistent with Pulmonary Adenocarcinoma,right upper lobe,"TTF1-Positive in the lesional cells
+Napsin A- Positive in the lesional cells
+p40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0155,IN Lungs-0155,ADENO,45/F,Features are consistent with Lepidic Adenocarcinoma,Right upper lobe lung mass,,,,,,
+IN Lungs-0156,IN Lungs-0156,ADENO,39/F,Features are consistent with Pulmonary Adenocarcinoma,Lung biopsy,"CK7-Positive 
+TTF1-Positive
+Napsin-Positive",1,,1,1,
+IN Lungs-0158,IN Lungs-0158,ADENO,40/M,Features are consistent with Pulmonary Adenocarcinoma,Left Lung,"TTF1-Positive
+Napsin-Positive
+p40-Positive in few cells",,,1,1,1
+IN Lungs-0159,IN Lungs-0159,ADENO,62/F,Features are consistent with “ Pulmonary Adenocarcinoma”,Right lung,"ALK(D5F3)-Negative
+PDL1(sp263)-weak positivity in 1% of cells",,,,,
+IN Lungs-0160,IN Lungs-0160,ADENO,70/F,"correlating morphology with IHC findings, Features are consistent with “Pulmonary Adenocarcinoma”",Right upper lobe mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0163,IN Lungs-0163,ADENO,47/M,Features are consistent with non small cell carcinoma & morphologically Adenocarcinoma,Left lung,"TTF1-Negative
+Napsin-Negative
+p40-positive in scattered cells",,,0,0,1
+IN Lungs-0165,IN Lungs-0165,ADENO,60/M,Features are consistent with Adenocarcinoma,Left upper lobe mass,"TTF1-Positive
+Napsin A-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0169,IN Lungs-0169,ADENO,73/M,Features are consistent with Pulmonary Adenocarcinoma,Right lung,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0176,IN Lungs-0176,ADENO,66/F,Features are consistent with Residual mucinous adenocarcinoma,Lung,"TTF1-Negative
+Napsin-Negative
+BRAF-Negative
+PDL1-Negative
+ck7-Patchy focal positive
+ck20-Negative",1,0,0,0,
+IN Lungs-0177,IN Lungs-0177,ADENO,67/F,Features are consistent with pulmonary Adenocarcinoma,Right lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0179,IN Lungs-0179,ADENO,71/M,Correlating IHC with morphology features are consistent with pulmonary adenocarcinoma,Left lung lesion,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0183,IN Lungs-0183,ADENO,58/F,Features are consistent with pulmonary  Adenocarcinoma,Lingular density,"TTF1-Positive
+Napsin-Positive
+P40-Negative",,,1,1,0
+IN Lungs-0195,IN Lungs-0195,SQUAMOUS,59/F,Features are consistent with squamous cell carcinoma,"Upper lobe lung mass, left side","TTF1-Negative
+p40-Positive
+p16-Positive",,,0,,
+IN Lungs-0198,IN Lungs-0198,ADENO,74/M,features are consistent with poorly differentiated non small cell lung carcinoma favours pulmonary adenocarcinoma,left hilar mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0201,IN Lungs-0201,SQUAMOUS,54/M,Features are consistent with squamous cell carcinoma,Left sided lung,"TTF1-Negative
+Napsin-Negative
+P40-Positive",,,0,0,1
+IN Lungs-0202,IN Lungs-0202,SQUAMOUS,80/M,Features are consistent with squamous cell carcinoma,Left upper lobe,"TTF1-Negative
+Napsin-Negative 
+p40-Positive",,,0,0,1
+IN Lungs-0203,IN Lungs-0203,ADENO,61/M,Features are consistent with  pulmonary adenocarcinoma,Right upper lobe mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0204,IN Lungs-0204,ADENO,42/F,Features are consistent with pulmonary adenocarcinoma,left lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0205,IN Lungs-0205,SQUAMOUS,65/F,Features are consistent with squamous cell carcinoma,Lung mass,"TTF1-Negative
+Napsin-Negative
+p40-Positive",,,0,0,1
+IN Lungs-0206,IN Lungs-0206,ADENO,59/F,Features are consistent with pulmonary adenocarcinoma,Left lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0207,IN Lungs-0207,ADENO,65/F,Features are consistent with non-small cell lung carcinoma. Correlating morphology with IHC possibility of adenocarcinoma with areas of sarcomatoid change is considered,Lung mass,"TTF1-Positive in the glandular areas. Negative in the spindle cell areas
+Napsin-Positive in the glans
+p40-Negative",,,1,1,0
+IN Lungs-0209,IN Lungs-0209,SQUAMOUS,58/M,"Features are consistent with non small cell lung carcinoma, morphology favours squamous cell carcinoma",left lung mass,,,,,,
+IN Lungs-0212,IN Lungs-0212,ADENO,53/F,Features are consistent with pulmonary adenocarcinoma,Middle lobe lung mass,"TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+p40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0217,IN Lungs-0217,SQUAMOUS,29/M,Features are consistent with squamous cell carcinoma,right lower lobe ,"TTF1-Negative
+Napsin-Negative
+p40-Positive",,,0,0,1
+IN Lungs-0226,IN Lungs-0226,ADENO,50/F,Features are consistent with Pulmonary adenocarcinoma,lung,"TTF1-Positive
+Napsin-Positive
+P40-negative",,,1,1,0
+IN Lungs-0229,IN Lungs-0229,ADENO,40/F,Features are consistent with pulmonary Adenocarcinoma,Right lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0230,IN Lungs-0230,ADENO,62/M,Features are consistent with Adenocarcinoma(micropapillary pattern),Right lung mass,,,,,,
+IN Lungs-0242,IN Lungs-0242,SQUAMOUS,55/M,"Features are consistent with non small cell carcinoma, morphology favours squamous cell carcinoma",Right lung mass,,,,,,
+IN Lungs-0244,IN Lungs-0244,ADENO,39/M,Features are consistent with Pulmonary Adenocarcinoma,Left lung mass,"TTF1-Positive
+Napsin-Positive
+P40-Negative",,,1,1,0
+IN Lungs-0247,IN Lungs-0247,SQUAMOUS,72/M,Features are consistent with squamous cell carcinoma,Left lung mass,"P40-Positive
+Napsin-Negative
+TTF1-Negative",,,0,0,1
+IN Lungs-0252,IN Lungs-0252,ADENO,61/F,Features are consistent with pulmonary adenocarcinoma,right lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0253,IN Lungs-0253,ADENO,51/F,Features are suspicious of Adenocarcinoma,Lung,"Napsin-Negative
+TTF1-Positive in few cells of the lesional glands
+p40-Negative",,,1,0,0
+IN Lungs-0256,IN Lungs-0256,ADENO,55/F,"Features are consistent with 
+1.left breast-Invasive carcinoma
+2.Right lung-Adenocarcinoma",right lung,"TTF1-Positive in the lesional cells
+Napsin A-Positive in the lesional cells
+GATA 3- Negative",,,1,1,
+IN Lungs-0257,IN Lungs-0257,SQUAMOUS,56/M,Features are consistent with poorly differentiate non small cell carcinoma favours squuamous cell carcinoma,lung,"TTF1-Negative
+Napsin A- Negative in the lesional cells 
+p40-Positive
+ALK-Negative
+PDL1-moderate positivity in 1% cells",,,0,0,1
+IN Lungs-0259,IN Lungs-0259,ADENO,50/M,Features are consistent with Pulmonary Adenocarcinoma,Right hilar mass,"TTF1-Positive
+Napsin-Positive
+P40-Negative",,,1,1,0
+IN Lungs-0263,IN Lungs-0263,ADENO,70/F,"Features are consistent with Adenocarcinoma(papillary, acinar, lepidic and focal micropapillary pattern)",Right upper lobe mass,"ALK-Negative
+PDL1-Negative",,,,,
+IN Lungs-0264,IN Lungs-0264,ADENO,70/M,Features are consistent with Adenocarcinoma poorly invasive mucinous adenocarcinoma,Lung biopsy,"TTF1-Negative in the lesional cells 
+Napsin A- Negative in the lesional cells
+P40-Negative in the lesional cells",,,0,0,0
+IN Lungs-0267,IN Lungs-0267,ADENO,72/M,Features are consistent with non small cell  lung carcinoma morphologically Adenocarcinoma,Right lung lesion,,,,,,
+IN Lungs-0268,IN Lungs-0268,ADENO,67/M,Features are consistent with metastatic poorly differentiate carcinoma favours adenocarcinoma possibly from lung,posterior right 3rd- 4th rid lesion,"CK7-Positive
+CK20-Negative
+TTF1-Negative
+Napsin-Focal grannular cyto plastic staining ",1,0,0,,
+IN Lungs-0272,IN Lungs-0272,SQUAMOUS,56/M,"Features are consistent with non small cell lung carcinoma , morphologically squamous cell carcinoma",Right lung mass,,,,,,
+IN Lungs-0280,IN Lungs-0280,SQUAMOUS,55/M,Features are consistent with non small cell carcinoma morphologically squamous cell carcinoma,Lung,,,,,,
+IN Lungs-0281,IN Lungs-0281,ADENO,70/F,"Features are consistent with non small cell carcinoma, morphology favours aednocarcinoma",Lung,"TTF1-Positive
+Napsin-Negative
+Synaptophysin-negative
+Chromogranin-Negative
+p40-Negative",,,1,0,0
+IN Lungs-0283,IN Lungs-0283,ADENO,45/F,Features are consistent with Lepidic Adenocarcinoma,Right lung mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0284,IN Lungs-0284,ADENO,64/M,Features are consistent with Invasive mucinous adenocarcinoma,Lung,,,,,,
+IN Lungs-0286,IN Lungs-0286,ADENO,49/M,Features are consistent with persistence of Adenocarcinoma in a diagnosed& treated case of carcinoma lung,"Left upper lobe, lung","TTF1-Weak nuclear positivity in occasional cells
+Napsin- granular positivity in the cytoplasm in few cells
+CD68-Negative in the cells Positive in the macrophages",,,1,1,
+IN Lungs-0288,IN Lungs-0288,ADENO,45/F,Features are consistent with Adenocarcinoma.,Lung Mass,,,,,,
+IN Lungs-0289,IN Lungs-0289,ADENO,70/M,"Features are consistent with Non Small Cell Carcinoma, morphologically Adenocarcinoma.",Left Upper Lobe Lung Mass,,,,,,
+IN Lungs-0294,IN Lungs-0294,ADENO,44/M,Features are suggestive of Adenocarcinoma,Left lung mass,,,,,,
+IN Lungs-0296,IN Lungs-0296,ADENO,60/M,Features are consistent with pulmonary  Adenocarcinoma,Right hilar mass,"TTF1-Positive
+P40-Negative",,,1,,0
+IN Lungs-0297,IN Lungs-0297,ADENO,73/M,Features are consistent with adenocarcinoma.,left upper lobe mass,,,,,,
+IN Lungs-0299,IN Lungs-0299,ADENO,55/M,"Features are consistent with Non Small Cell Carcinoma, Morphologically Adenocarcinoma.",Left lung,,,,,,
+IN Lungs-0300,IN Lungs-0300,ADENO,62/F,Features are consistent with pulmonary adenocarcinoma,Right lung biopsy,"TTF1-Positive in the lesional  cells
+Napsin A- Positive in the lesional cells
+P40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0303,IN Lungs-0303,ADENO,54/M,"Features are consistent with Non Small Cell Carcinoma, Morphology favours Adenocarcinoma.",Right Middle Lobe Mass,,,,,,
+IN Lungs-0305,IN Lungs-0305,ADENO,42/F,Features are consistent with Pulmonary Adenocarcinoma.,Right Lung,"Pan CK-  Positive in the lesional cells
+TTF1-  Positive in the lesional cells
+Napsin  -  Positive in the lesional cells
+P40-  Negative
+Vimentin  -  Negative",,,1,1,0
+IN Lungs-0306,IN Lungs-0306,SQUAMOUS,56/M,"Features are consistent with Non Small Cell Lung Carcinoma, morphology favours Squamous Cell Carcinoma.","Right Lung, Bronchial Biopsy",,,,,,
+IN Lungs-0307,IN Lungs-0307,ADENO,72/M,Features are consistent with Pulmonary Adenocarcinoma.,Lung biopsy,"TTF1-  Positive in the lesional cells
+Napsin A-  Positive in the lesional cells
+WT1-  Negative in the lesional cells
+Calretinin -  Negative in the lesional cells",,,1,1,
+IN Lungs-0308,IN Lungs-0308,ADENO,76/M,Features are consistent with Pulmonary Adenocarcinoma.,"CT guided biopsy, lung","TTF1 -  Positive in the lesional cells
+Napsin A  -  Positive in the lesional cells
+P40-  Negative",,,1,1,0
+IN Lungs-0309,IN Lungs-0309,ADENO,50/F,Features are consistent with Adenocarcinoma.,Lung biopsy,,,,,,
+IN Lungs-0311,IN Lungs-0311,SQUAMOUS,65/M,Correlating morphology with IHC Features are consistent with squamous cell carcinoma,Right lower lobe mass,"TTF1-Negative
+Napsin-negative
+p40-Positive in lesional cells
+PanCk- Positive in lesional cells",,,0,0,1
+IN Lungs-0312,IN Lungs-0312,SQUAMOUS,60/M,Features are consistent with Non Small Cell Lung Carcinoma morphologically Squamous Cell Carcinoma.,Left lower lobe ,,,,,,
+IN Lungs-0315,IN Lungs-0315,ADENO,63/F,Features are consistent with residual Adenocarcinoma in a diagnosed and treated case of carcinoma lung,left upper lobe,,,,,,
+IN Lungs-0316,IN Lungs-0316,SQUAMOUS,75/M,Features are consistent with Squamous Cell Carcinoma.,Right Lung Mass Biopsy,,,,,,
+IN Lungs-0317,IN Lungs-0317,ADENO,76/M,Features are consistent with non small cell lung carcinoma morphologically Adenocarcinoma,Left upper lobe,,,,,,
+IN Lungs-0318,IN Lungs-0318,ADENO,77/M,Features are consistent with Pulmonary Adenocarcinoma.,Bronchoscopic guided biopsy,TTF1 -  Positive in the lesional cells Napsin A  -  Positive in the lesional cells P40-  Negative,,,1,1,0
+IN Lungs-0319,IN Lungs-0319,ADENO,63/F,Features are consistent with Pulmonary Adenocarcinoma., CT guided biopsy from Left Lung,"TTF 1 – Positive in lesional cells
+Napsin – Granular cytoplasmic positivity in lesional cells
+P 40 – Negative",,,1,1,0
+IN Lungs-0320,IN Lungs-0320,ADENO,77/M,"Features are consistent with Non Small Cell Carcinoma, morphology favours Invasive Mucinous Adenocarcinoma.",right lupper lobe ,"CK7-positive in the lesional cells
+CK20-Negative in the lesional cells
+TTF1-Positive in the lesional cells
+Napsin A-Positive in the lesional cells",1,0,1,1,
+IN Lungs-0321,IN Lungs-0321,SQUAMOUS,34/F,Features are consistent with squamous cell carcinoma,Endobronchial biopsy,"P40-Positive in lesional cells
+TTF1-Negative",,,0,1,
+IN Lungs-0327,IN Lungs-0327,ADENO,65/M,Features are consistent with Non Small Cell Carcinoma - Favours Adenocarcinoma.,Right Upper Lobe Lung,"TTF1 – Negative
+Napsin – Positive
+P40 – Negative",,,0,1,0
+IN Lungs-0330,IN Lungs-0330,SQUAMOUS,45/F,Features are consistent with Squamous Cell Carcinoma In A Known Case Of Carcinoma Cervix., Right Lung ,"TTF1 – Negative in the lesional cells
+Napsin A – Negative in the lesional cells
+P40 – Positive in the lesional cells",,,0,0,1
+IN Lungs-0334,IN Lungs-0334,SQUAMOUS,64/M,Features are consistent with squamous cell carcinoma,Right lower lobe ,"TTF1-Negative in the lesional cells
+Napsin A-Negatve in the lesional cells
+p40-Positive in the lesional cells",,,0,0,1
+IN Lungs-0336,IN Lungs-0336,ADENO,64/M,Features are consistent with Adenocarcinoma.,Right upper lobe lung mass,,,,,,
+IN Lungs-0338,IN Lungs-0338,ADENO,70/M,Features are consistent with Pulmonary adenocarcinoma,Right lung,"TTF1- Positive in the lesional cells 
+Napsin- Positive in  the lesional cells
+p40-Positive in the normal epithelim, negative in the lesional cells",,,1,1,
+IN Lungs-0339,IN Lungs-0339,ADENO,49/M,"Features are consistent with Residual/ Reccurence in a diagnosed case of Adenocarcinoma, status post chemotherapy",Lung,,,,,,
+IN Lungs-0340,IN Lungs-0340,ADENO,70/M,Features are consistent with poorly differentiate with pulmonary adenocarcinoma,Right main bronchus,"P40-Negative in lesional cells
+Napsin-some cells shows positivity
+TTF1-Positive in the lesional cells
+Chromogranin-Negative
+Synaptophysin-Negative",,,1,1,0
+IN Lungs-0341,IN Lungs-0341,ADENO,60/M,Features are consistent with non small cell carcinoma possibly adenocarcinoma,Right bronchial tree,"TTF1-Neuclear positive in the lesional cells
+Napsin-granular positive in the lesional cells
+P40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0345,IN Lungs-0345,ADENO,53/M,Features are consistent with adenocarcinoma with micropapillary pattern,Left hilar mass lesion,"TTF1-positive
+Napsin- Negative
+P40-Negative
+Synaptophysin-Negative
+Chromogranin-Negative",,,1,0,0
+IN Lungs-0346,IN Lungs-0346,SQUAMOUS,50/M,Features are consistent with Non Small Cell Lung Carcinoma morphologically Squamous Cell Carcinoma.,Right bronchus,,,,,,
+IN Lungs-0348,IN Lungs-0348,ADENO,53/M,Features are consistent with pulmonary  Adenocarcinoma,Left lung,"TTF1-Positive
+Napsin-Positive
+P40-Negative",,,1,1,0
+IN Lungs-0351,IN Lungs-0351,ADENO,60/M,Features are consistent with Adenocarcinoma,Lung biopsy,,,,,,
+IN Lungs-0352,IN Lungs-0352,SQUAMOUS,72/M,"Correlating morphology with IHC, Features are consistent with Squamous cell carcinom",Right lower lobe ,"TTF1-Negative
+Napsin-Negative
+P40-Positive",,,0,0,1
+IN Lungs-0354,IN Lungs-0354,ADENO,75/M,Correlating morphology and IHC features are consistent with pulmonary adenocarcinoma,Left lower lobe lung ,"TTF1-Diffuse strong nuclear positive
+Napsin-Positive
+p40-Negative
+Synaptophysin-Negative
+Chromogranin-Negative",,,1,1,0
+IN Lungs-0356,IN Lungs-0356,ADENO,49/M,Features are consistent with Adenocarcinoma of lung origin,Right lung mass,"CK7-Positive in the lesional cells
+CK20-negative in the lesional cells
+Napsin- Positive in the lesional cells
+TTF1- Positive in the lesional cells",1,0,1,1,
+IN Lungs-0357,IN Lungs-0357,ADENO,64/F,Features are consistent with Non Small Cell Lung Carcinoma morphology favours Adenocarcinoma,Lymph Node,,,,,,
+IN Lungs-0360,IN Lungs-0360,ADENO,70/M,Features are suggestive of poorly differentiated non small cell lung carcinoma possibly adenocarcinoma,left upper lobe of lung ,,,,,,
+IN Lungs-0361,IN Lungs-0361,SQUAMOUS,44/F,Features are consistent with non small cell lung carcinoma morphologically squamous cell carcinoma,Left lower lobe lung ,,,,,,
+IN Lungs-0363,IN Lungs-0363,ADENO,65/M,Features are suggestive of pulmonary adenocarcinoma,Right lung,"TTF1-Positive
+Napsin-Positive",,,1,1,
+IN Lungs-0365,IN Lungs-0365,SQUAMOUS,66/M,Features are suspicious of squamous cell carcinoma,Right UL,"TTF1-Negative in the nest of atypical cells
+Napsin A- Negative in the nest of atypical cells
+P40-Positive in the nest of atypical cells",,,0,0,1
+IN Lungs-0366,IN Lungs-0366,SQUAMOUS,52/M,Correlating morphology with IHC Features are consistent with squamous cell carcinoma,Lung biopsy,"TTF1-Negative
+Napsin A-Negative
+p40-Positive in the lesional cells",,,0,0,1
+IN Lungs-0369,IN Lungs-0369,ADENO,47/M,Features are consistent with Lepidic Adenocarcinoma,Left lung,,,,,,
+IN Lungs-0371,IN Lungs-0371,ADENO,60/M,Features are consistent with Pulmonary adenocarcinoma,Right upper lobe,"TTF1-Positive
+Napsin-Positive
+p63-Positive in the some of the cells",,,1,1,
+IN Lungs-0377,IN Lungs-0377,SQUAMOUS,78/M,Features are consistent with squamous cell carcinoma,Lung biopsy,"TTF1-Negative in the lesional cells
+Napsin-Negative in the lesional cells
+p63-Nuclear positivity in the lesional cells
+ck5/6-Positive in the lesional cells",,,0,0,
+IN Lungs-0378,IN Lungs-0378,SQUAMOUS,67/M,Features are consistent with Non Small Cell Carcinoma. Morphology favours Squamous Cell Carcinoma.,Right lung,,,,,,
+IN Lungs-0382,IN Lungs-0382,SQUAMOUS,70 /M,Features are consistent with Squamous cell Carcinoma. ,Right lung,,,,,,
+IN Lungs-0383,IN Lungs-0383,ADENO,60/F,Features are conistent with non small cell carcinoma morpholgically adenocarcinoma,Right upper lobe lung mass,,,,,,
+IN Lungs-0384,IN Lungs-0384,SQUAMOUS,63/M,Features are consistent with squamous cell carcinoma involving pleura,left apical lobe of lung,"TTF1-Negative in the cells
+Napsin-Negatve in the cells
+p63-Nuclear positivity in the cells
+ck5/6-Positive in the cells",,,0,0,
+IN Lungs-0385,IN Lungs-0385,SQUAMOUS,85/M,Features are consistent with Squamous Cell Carcinoma. ,Lung biopsy,,,,,,
+IN Lungs-0387,IN Lungs-0387,SQUAMOUS,75/M,Features are consistent with squamous cell carcinoma,Right lung lower lobe mass,"TTF1-Negative
+Napsin A- Negative
+p40-Positive",,,0,0,1
+IN Lungs-0389,IN Lungs-0389,SQUAMOUS,75/M,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,Biopsy Mass lesion lung,,,,,,
+IN Lungs-0394,IN Lungs-0394,ADENO,47/M,Features are consistent with Adenocarcinoma.,Right lung,,,,,,
+IN Lungs-0395,IN Lungs-0395,ADENO,65/M,Features are consistent with Lepidic Predominant Adenocarcinoma.,Right lung mass,,,,,,
+IN Lungs-0396,IN Lungs-0396,ADENO,55/M,Features are consistent with poorly differentiated non small cell carcinoma morphologically favours adenocarcinoma,Bronchial mucosal biopsy,"P40-Negative in lesional cells
+P63-Negative in lesional cells
+TTF1-Positive in lesional cells
+Napsin-Positive in lesional cells",,,1,1,0
+IN Lungs-0397,IN Lungs-0397,ADENO,59/M,Features are consistent with adenocarcinoma with lepidic pattern,right middle lobe,,,,,,
+IN Lungs-0398,IN Lungs-0398,SQUAMOUS,60/M,"Features are consistent with Non Small Cell Lung Carcinoma, morphologically squamous cell carcinoma.",Left lung upper lobe.,,,,,,
+IN Lungs-0399,IN Lungs-0399,ADENO,45/M,Features are consistent with non small cell lung carcinoma favours pulmonary adenocarcinoma,Bronchial mucosal biopsy,"TTF1-Positive in lesional cells
+Napsin A-Positive in lesional cells
+p63-Negative
+P40-Negative",,,1,1,0
+IN Lungs-0400,IN Lungs-0400,SQUAMOUS,53/M,Features are consistent with Squamous Cell Carcinoma (Possibility of Metastasis In a Known Case of Carcinoma Oral Mucosa Is considered).,Right upper lobe lung.,,,,,,
+IN Lungs-0402,IN Lungs-0402,ADENO,57/F,"Features are suggestive of Recurrent Non Small Cell Lung Carcinoma, in a known and treated case of Pulmonary Adenocarcinoma.",Bronchial Biopsy ,,,,,,
+IN Lungs-0404,IN Lungs-0404,ADENO,50/M,Features are consistent with non small cell lung carcinoma favoring adenocarcinoma,Sub carinal lymph node,"TTF1-Positive in lesional cells
+Napsin A-Positive lesional cells
+p63-Negative
+P40-Negative",,,1,1,0
+IN Lungs-0405,IN Lungs-0405,ADENO,60/M,Features are consistent with Non Small Cell Lung Carcinoma morphology favours adenocarcinoma.,"Lung Mass, Right Upper Lobe",,,,,,
+IN Lungs-0407,IN Lungs-0407,ADENO,50/M,"Features are consistent with Metastatic Adenocarcinoma, possibly from
+Lung.",Lymphnode Biopsy,"CK 7 - Positive
+Ck 20 - Negative
+TTF 1 – Positive",1,0,1,,
+IN Lungs-0409,IN Lungs-0409,ADENO,60/F,Features are consistent with Adenocarcinoma-Lepidic predominant,Lung biopsy,"TTF1-Positive
+Napsin- Positive
+P40-Negative",,,1,1,0
+IN Lungs-0410,IN Lungs-0410,SQUAMOUS,48/M,"Correlating IHC with morphology features are suggestive of Squamous Cell
+Carcinoma of Lung.",Trucut Biopsy of Lung Mass,"TTF 1 – Negative
+Napsin – Negative
+P 40 – Positive",,,0,0,1
+IN Lungs-0414,IN Lungs-0414,SQUAMOUS,70/M,"Features are consistent with Non Small Cell Carcinoma, morphology
+favours Squamous Cell Carcinoma.",Biopsy Left Lung,,,,,,
+IN Lungs-0418,IN Lungs-0418,SQUAMOUS,53/M,Features are consistent with squamous cell carcinoma,Right Upper lobe,"TTF1-Negative
+Napsin-Negative",,,0,0,
+IN Lungs-0421,IN Lungs-0421,SQUAMOUS,70/M,Features are consistent with squamous cell carcinoma,Right lower lobe,,,,,,
+IN Lungs-0422,IN Lungs-0422,SQUAMOUS,60/M,Features are consistent with squamous cell carcinoma,Right bronchus,,,,,,
+IN Lungs-0425,IN Lungs-0425,ADENO,56/M,"Features are consistent with adenocarcinoma , lung with lepidic pattern 95% and alinar pattern 5%",Upper lobe of lung,"CK7-Positive in the tumor cells
+Napsin-granular positive in the tumor cells
+TTF1-Positive in the tumor cells",1,,1,1,
+IN Lungs-0426,IN Lungs-0426,ADENO,50/M,"Features are suggestive of non small cell carcinoma lung, features favouring Adenocarcinoma",Right upper lobe mass,,,,,,
+IN Lungs-0427,IN Lungs-0427,ADENO,65/M,Features are consistent with non small cell carcinoma morphology favours adenocarcinoma,Left lower lobe,,,,,,
+IN Lungs-0428,IN Lungs-0428,ADENO,84/M,Features are consistent with Lepidic Adenocarcinoma,Right lower lobe,"TTF1-Positive
+Npasin-Negative 
+P40-Negative",,,1,0,0
+IN Lungs-0431,IN Lungs-0431,ADENO,58/M,Features are consistent with Lepidic adenocarcinoma,Lung,"p40-Negative
+Napsin-Positive
+TTF1-Positive",,,1,1,0
+IN Lungs-0432,IN Lungs-0432,ADENO,70/M,Features are consistent with Lepidic Adenocarcinoma,Left lower lobe,"TTF1-Positive
+Napsin A-Positive
+P40-Negative",,,1,1,0
+IN Lungs-0435,IN Lungs-0435,ADENO,75/M,Features are consistent with adenocarcinoma,Bronchoscopic biopsy,,,,,,
+IN Lungs-0438,IN Lungs-0438,SQUAMOUS,44/M,Features are consistent with squamous cell carcinoma,left upper lobe mass,,,,,,
+IN Lungs-0439,IN Lungs-0439,ADENO,55/M,Features are consistent with adenocarcinoma,Left upper lobe,,,,,,
+IN Lungs-0440,IN Lungs-0440,SQUAMOUS,72/M,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,Lung biopsy,,,,,,
+IN Lungs-0441,IN Lungs-0441,SQUAMOUS,60/M,Features are consistent with Squamous cell carcinoma,Right middle lobe,"TTF1- Negative in lesional cells
+Napsin A- Negative in lesional cells
+P40-Strong nuclear positivity in lesional cells",,,0,0,1
+IN Lungs-0443,IN Lungs-0443,ADENO,60/M,Features are consistent with poorly differentiated carcinoma favours poorly differentiated adenocarcinoma,Middle lobe mass,"TTF1-Strong nuclear positivity in lesional cells
+Napsin A-cytoplasmic granular positivity in lesional cells
+p40-negative
+Synaptophysin-Negative
+Chromogranin a-Negative",,,1,1,0
+IN Lungs-0448,IN Lungs-0448,SQUAMOUS,49/M,Features are consistent with squamous cell carcinoma,right lung mass,,,,,,
+IN Lungs-0450,IN Lungs-0450,SQUAMOUS,70/M,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,Left upper lobe,,,,,,
+IN Lungs-0451,IN Lungs-0451,ADENO,65/M,Features are consistent with Lepidic adenocarcinoma,Lung,"TTF1-Positive
+Napsin- Positive
+P40-Negative",,,1,1,0
+IN Lungs-0455,IN Lungs-0455,ADENO,65/M,Features are consistent with Lepidic adenocarcinoma,Lung,"TTF1-Negative
+Napsin-Positive
+P40-Negative",,,0,1,0
+IN Lungs-0456,IN Lungs-0456,SQUAMOUS,55/M,Features are consistent with squamous cell carcinoma,Right middle lobe,,,,,,
+IN Lungs-0458,IN Lungs-0458,ADENO,38/F,Features are consistent with pulmonary  Adenocarcinoma,Pleural biopsy,"TTF1-Nuclear positivity lesional cells
+Napsin-cytoplasmic granular positivity in lesional cells
+",,,1,1,
+IN Lungs-0460,IN Lungs-0460,ADENO,58/M,Features are consistent with Lepidic adenocarcinoma,Right lung,"p40-Negative
+Napsin A-Positive
+TTF1-Positive",,,1,1,0
+IN Lungs-0461,IN Lungs-0461,ADENO,60/M,Features are suggestive of Adenocarcinoma (Lepidic with solid component),Lung biopsy,,,,,,
+IN Lungs-0462,IN Lungs-0462,ADENO,60/M,Features are consistent with Lepidic adenocarcinoma,Right lung,"p40-Negative
+TTF1-Positive
+Napsin-Positive",,,1,1,0
+IN Lungs-0463,IN Lungs-0463,ADENO,40/M,Features are consistent with non small cell carcinoma morphology favours adenocarcinoma(acinar pattern),Right upper lobe mass,"TTF1- Diffuse strong positivity in lesional cells
+Napsin A-diffuse granular cytoplasmic positivity in lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0464,IN Lungs-0464,ADENO,58/M,"Features are consistent with adenocarcinoma , favouring lung carcinoma",Pleura,"CK7-positive in the lesional cells
+ck20-Negative
+TTF1-Positive in lesional cells
+Napsin-Positive in lesional cells",1,0,1,1,0
+IN Lungs-0465,IN Lungs-0465,ADENO,45/M,Features are consistent with non small cell carcinoma favours adenocarcinoma,Transbronchial biopsy,,,,,,
+IN Lungs-0467,IN Lungs-0467,SQUAMOUS,45/M,Features are suggestive of squamous cell carcinoma possibility of metastasis is considered,Lung mass,,,,,,
+IN Lungs-0468,IN Lungs-0468,SQUAMOUS,58/M,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,Lung,,,,,,
+IN Lungs-0469,IN Lungs-0469,SQUAMOUS,70/M,Features are consistent with squamous cell carcinoma,right buccal mucosa,,,,,,
+IN Lungs-0470,IN Lungs-0470,ADENO,32/F,Features are consistent with Lepidic adenocarcinoma,Lung,"p40-Negative
+Napsin-Positive
+TTF1-Positive
+ck7-Positive
+ck20-Negtaive",1,0,1,1,0
+IN Lungs-0471,IN Lungs-0471,ADENO,56/M,Features are consistent with lepidic adenocarcinoma with lepidic pattern,Right lung,"p40-Negative
+Napsin-Positive
+TTF1-Postive 
+ck7-Positive
+ck20-Negative",1,0,1,1,0
+IN Lungs-0472,IN Lungs-0472,ADENO,55/F,Features are consistent with lepidic adenocarcinoma with lepidic pattern,Right lung,"Napsin-positive
+TTF1-Positive
+ck7-Positive
+ck20-Negative",1,0,1,1,
+IN Lungs-0474,IN Lungs-0474,ADENO,54/F,"Correlating morphology with the IHC results, features are consistent with Pulmonary Adenocarcinoma",Hypoechoiec Mass of Hilum,"TTF 1 Positive in lesional cells
+Napsin A - Positive in lesional cells
+P40 – Negative",,,1,1,0
+IN Lungs-0476,IN Lungs-0476,SQUAMOUS,68/M,Features are consistent with squamous cell carcinoma,Lung biopsy,"p40-Positive
+Napsin-negative
+TTF1-Negative",,,0,0,1
+IN Lungs-0477,IN Lungs-0477,SQUAMOUS,65/M,Features are consistent with squamous cell carcinoma,Endobronchial biopsy,"p40-Positive 
+Napsin-Negative
+TTF1-Negative",,,0,0,1
+IN Lungs-0480,IN Lungs-0480,ADENO,55/F,Features are consistent with Lepidic adenocarcinoma,Lung biopsy,"p40-Negative
+Napsin-Positive
+TTF1-Positive
+ck7-Positive",0,,1,1,0
+IN Lungs-0481,IN Lungs-0481,SQUAMOUS,48/M,Features are consistent with squamous cell carcinoma,Lung biopsy,"p40-Positive
+Napsin A-Negative
+TTF1-Negative",0,0,0,0,1
+IN Lungs-0482,IN Lungs-0482,ADENO,54/M,Features are consistent with lepidic adenocarcinoma with acinar pattern,Right upper lobe mass,"p40-Negative
+",,,1,1,0
+IN Lungs-0484,IN Lungs-0484,SQUAMOUS,65/M,Features are consistent with squamous cell carcinoma,Left lower lobe,"p40-Positive
+Napsin A-Negative
+TTF1-Negative",,,0,0,1
+IN Lungs-0486,IN Lungs-0486,ADENO,80/M,Features are consistent with Lepidic aenocarcinoma,Left Upper lobe,"P40-Negative
+Napsin A-Positive
+TTF1-Positive",,,1,1,0
+IN Lungs-0490,IN Lungs-0490,SQUAMOUS,54/M,Features are consistent with squamous cell carcinoma,Lung,"p40-Positive 
+TTF1-Negative",,,0,,1
+IN Lungs-0492,IN Lungs-0492,ADENO,64/M,Features are consistent with Lepidic adenocarcinoma with acinar pattern,Right lung,"P40-Negative
+Napsin A-Positive
+TTF1-Negative
+ck7-Positive",1,,0,1,0
+IN Lungs-0493,IN Lungs-0493,SQUAMOUS,65/M,Features are consistent with squamous cell carcinoma,Lung,"p40-Positive
+Napsin A-Negative 
+TTF1-Negative
+Ck7-Negative",0,,0,0,1
+IN Lungs-0494,IN Lungs-0494,SQUAMOUS,50/M,Features are consistent with squamous cell carcinoma ,Right lung ,"p40-Positive
+Npasin A-Negative
+TTF1-Negative",,,0,0,1
+IN Lungs-0497,IN Lungs-0497,SQUAMOUS,63/M,"Features are consistent with non small cell carcinoma, morphology favours squamous cell carcinoma",Right lower lobe mass,,,,,,
+IN Lungs-0498,IN Lungs-0498,ADENO,57/F,Features are consistent with pulmonary signet ring cell adenocarcinoma,Bronchial biopsy,"TTF1- Nuclear positivity in lesional cells
+Napsin-cytoplasmic granular positivity in lesional cells
+P40-Negative in lesional cells 
+Alk(D5f3)-Negative",,,1,1,0
+IN Lungs-0501,IN Lungs-0501,ADENO,65/M,Features are consistent with Adenocarcinoma,Lung lesion,,,,,,
+IN Lungs-0503,IN Lungs-0503,ADENO,67/M,Features are consistent with lepidic adenocarcinoma with lepidic pattern,Left UL,"p40-Negative
+Napsin A-Positive
+TTF1-Positive",,,1,1,0
+IN Lungs-0505,IN Lungs-0505,ADENO,41/M,Features are consistent with poorly differentiated non small cell carcinoma possibilities considered   poorly differentiated adenocarcinoma,Lung mass,"p40-Negative
+Napsin-Negative
+TTF1-positive",,,1,0,0
+IN Lungs-0509,IN Lungs-0509,ADENO,38/M,feature are consistent with Lepidic adenocarcinoma acinar pattern,Right UL,"P40-Negative
+Napsin A-Positive
+TTF1-Positive",,,1,1,0
+IN Lungs-0512,IN Lungs-0512,ADENO,85/M,"Features are consistent with carcinoma, favours adenocarcinoma",Bronchial biopsy,,,,,,
+IN Lungs-0513,IN Lungs-0513,ADENO,77/M,Features are consistent with Adeno carcinoma,Right lower lobe,,,,,,
+IN Lungs-0517,IN Lungs-0517,ADENO,67/M,Features are consistent with poorly differentiated non small cell carcinoma favours pulmonary adenocarcinoma,Right upper lobe endobronchial lesion,"TTF1-Positive
+Napsin- Negative
+P40-Negative",,,1,0,0
+IN Lungs-0518(a),IN Lungs-0518,SQUAMOUS,59/M,Features are consistent with Non small cell carcinoma morphologically favours squamous cell carcinoma,Bronchial biopsy,,,,,,
+IN Lungs-0518(b),IN Lungs-0518,SQUAMOUS,59/M,Features are consistent with Non small cell carcinoma morphologically favours squamous cell carcinoma,Bronchial biopsy,,,,,,
+IN Lungs-0520,IN Lungs-0520,ADENO,29/M,Features are consistent with pulmonary  Adenocarcinoma,Left Upper lobe,"TTF1-Positive
+Napsin-Positive",,,1,1,
+IN Lungs-0521,IN Lungs-0521,SQUAMOUS,55/M,Features are suggestive of squamous cell carcinoma,Right middle lobe bronchus,,,,,,
+IN Lungs-0522,IN Lungs-0522,ADENO,65/F,Features are consistent with adenocarcinoma,Bronchial biopsy,,,,,,
+IN Lungs-0523,IN Lungs-0523,ADENO,45/F,Features are consistent with Pulmonary adenocarcinoma,Bronchial biopsy,,,,,,
+IN Lungs-0524,IN Lungs-0524,SQUAMOUS,49/M,features are consistent with squamous cell carcinoma,right upper lobe mass,"TTF1-Negative
+Napsin-Negative
+p40-positive in the more cells",,,0,0,1
+IN Lungs-0525,IN Lungs-0525,ADENO,62/F,Features are consistent with Pulmonary Adenocarcinoma.,Right Lung Lower Mass,"TTF 1 - Strong nuclear positivity in lesional cells
+Napsin - A - Strong cytoplasmic granular positivity in lesional cells
+P40 - Negative",,,1,1,0
+IN Lungs-0526,IN Lungs-0526,ADENO,60/M,Features are consistent with non small cell carcinoma morphology favours adenocarcinoma,Right upper lobe of lung,,,,,,
+IN Lungs-0527,IN Lungs-0527,SQUAMOUS,43/F,features are consistent with squamous cell carcinoma,Right upper lobe,"TTF1-Negative
+Napsin-Negative
+p40-positive in the lesional cells
+p16-positive in the lesional cells",,,0,0,1
+IN Lungs-0528,IN Lungs-0528,SQUAMOUS,72/F,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,"lower lobe,left lung",,,,,,
+IN Lungs-0529,IN Lungs-0529,SQUAMOUS,72/F,Features are consistent with non small cell carcinoma morphology favours squamous cell carcinoma,Left upper lobe mass,,,,,,
+IN Lungs-0530,IN Lungs-0530,ADENO,56/M,Features are consistent with non small cell carcinoma possibly adenocarcinoma,Left lower lobe,,,,,,
+IN Lungs-0531,IN Lungs-0531,ADENO,47/M,Features are consistent with non small cell carcinoma morphology favours adenocarcinoma,Left lung mass,,,,,,
+IN Lungs-0532,IN Lungs-0532,ADENO,58/F,Features are consistent with non small cell carcinoma morphology favours adenocarcinoma,Left upper lobe mass,,,,,,
+IN Lungs-0533,IN Lungs-0533,ADENO,60/F,Features are consistent with pulmonary  Adenocarcinoma,bronchial biopsy,"TTF1-Positive in lesional cells
+Napsin A-Positive in lesional cells
+P40-Negative in lesional cells",,,1,1,0
+IN Lungs-0535,IN Lungs-0535,ADENO,66/F,features are consistent with pulmonary adenocarcinoma,lung biopsy,"TTF1-Positive in lesional cells
+Napsin- positive in lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0536,IN Lungs-0536,ADENO,67/M,"Features are consistent with are consistent with non small cell carcinoma , morphology favours adenocarcinoma(lepidic & solid pattern)",lung biopsy,,,,,,
+IN Lungs-0537,IN Lungs-0537,SQUAMOUS,55/F,Features are consistent with squamous cell carcinoma,left lung biopsy,"TTF1-Negative in lesional cells
+Napsin-Negative in lesional cells
+p40-Positive in lesional cells",,,0,0,1
+IN Lungs-0538,IN Lungs-0538,ADENO,74/F,Features are consistent with adenocarcinoma [acinar & lepidic pattern],CT guided biopsy,,,,,,
+IN Lungs-0539,IN Lungs-0539,ADENO,71/F,Features are consistent with residual / reccurence pulmonary adenocarcinoma in a diagnosed case of carcinoma lung,left lung nodule,,,,,,
+IN Lungs-0541,IN Lungs-0541,ADENO,77/M,Features are consistent with pulmonary  Adenocarcinoma,left hilar mass,"TTF1-Positive
+Napsin-Positive
+p40-Negative",,,1,1,0
+IN Lungs-0542,IN Lungs-0542,ADENO,77/M,"Features are consistent with non small cell lung carcinoma, morphology favours Adenocarcinoma",Left UL mass,,,,,,
+IN Lungs-0543,IN Lungs-0543,ADENO,70/M,"Features are consistent with non small cell lung carcinoma, morphology and IHC favours pulmonary adenocarcinoma",Right upper lobe,"TTF1-Positive in lesional cells
+Napsin-Positive in lesional cells
+P40-Negative in lesional cells",,,1,1,0
+IN Lungs-0545,IN Lungs-0545,ADENO,66/F,Features are consistent with pulmonary adenocarcinoma,Right lung mass,"TTF1-Nuclear positivity in the lesional cells
+Napsin-cytoplastice granular positivity in the lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0546,IN Lungs-0546,ADENO,60/M,Features are consistent with non small cell carcinoma morphologically adenocarcinoma,Bronchial biopsy from left secondary carina,"TTF1-Nuclear positive in the lesional cells
+Napsin-cytoplastic granular positivity in the lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0547,IN Lungs-0547,ADENO,71/F,Features are consistent with metastatic rectal adenocarcinoma in a diagnosed case of carcinoma rectum,Right lung nodule,"TTF1-Negative in the lesional cells
+Napsin-Negative  in the lesional cells
+Ck7-Negative in the lesional cells
+Ck20-Positive in the lesional cells ",0,1,0,0,
+IN Lungs-0548,IN Lungs-0548,ADENO,50/M,"Features are consistent with non small cell lung carcinoma, morphology & IHC results favours pulmonary adenocarcinoma",EUS-FNA from mass encasing aorta,"TTF1-Positive in lesional cells
+Napsin- Positive in lesional cells
+P40-Negative in lesional cells",,,1,1,0
+IN Lungs-0549,IN Lungs-0549,ADENO,32/M,Features are consistent with Pulmonary Adenocarcinoma,"LEFT LUNG LESION 
+- CT Guided guided Biopsy","TTF1 - Nuclear positivity in the lesional cells
+Napsin - Cytoplasmic granular positivity in the lesional cells
+P40 – Negative",,,1,1,0
+IN Lungs-0550,IN Lungs-0550,ADENO,59/F,"Features are consistent with poorly differentiated non small cell carcinoma , immunohisto chemistry favours pulmonary adenocarcinoma",left lower lobe lesion,"TTF1- Nuclear positivity in the lesional cells
+Napsin-cytoplastic granular positivity in the lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0551,IN Lungs-0551,SQUAMOUS,84/M,Features are consistent with non small cell carcinoma morphology & IHC features favour squamous cell carcinoma,Right Lung biopsy,"TTF1-Negative
+Napsin-Negative
+P40-Positive in lesional cells",,,0,0,1
+IN Lungs-0552,IN Lungs-0552,ADENO,68/M," features are suggestive of Poorly Differentiated Non-small cell carcinoma, Favouring
+Adenocarcinoma",Right lower lobe mass,"TTF1 - Patchy positive in lesional cells
+Napsin - Positive
+P40 - Scattered positive",,,,,
+IN Lungs-0554,IN Lungs-0554,ADENO,65/M,Features are consistent with Pulmonary adenocarcinoma,left upper lobe lung ,"TTF1-Positive in lesional cells
+Napsin A-Negative
+CK7-Negative
+CK20-Negative",0,0,1,0,
+IN Lungs-0555,IN Lungs-0555,ADENO,52/F,"Features are consistent with Non Small Cell Carcinoma, Morphology favours Adenocarcinoma.",Bronchoscopic guided biopsy,,,,,,
+IN Lungs-0558,IN Lungs-0558,ADENO,66/F,Features are consistent with metastatic pulmonary adenocarcinoma,Right lower Lymph node,,,,,,
+IN Lungs-0559,IN Lungs-0559,SQUAMOUS,68/M,"Features are consistent with non small cell carcinoma, morphology IHC favours squamous cell carcinoma",Right lung UL mass,"TTF1-Negative
+Napsin-Negative
+p40-Positive in the lesional cells",,,0,0,1
+IN Lungs-0560,IN Lungs-0560,ADENO,38/M,Features are consistent with pulmonary  Adenocarcinoma,EUS Guided biopsy from the lump lesion,"TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+ALK-Positive in the lesional cells",,,1,1,
+IN Lungs-0561,IN Lungs-0561,ADENO,48/M,Features are consistent with pulmonary adenocarcinoma,Lung mass,"TTF1-Positive in the lesional cells
+Napsin-Positive in the lesional cells
+p40-Negative in the lesional cells",,,1,1,0
+IN Lungs-0562,IN Lungs-0562,SQUAMOUS,61/M,"Features are consistent with non small cell carcinoma, morphology & IHC Features favours squamous cell carcinoma",Right lung mass,"TTF1-Negative in lesional cells
+P40-Positive in lesional cells
+Calretinin-Negative",,,0,0,1
+IN Lungs-0564,IN Lungs-0564,ADENO,68/M,Features are consistent with non small cell carcinoma morphologically favours adenocarcinoma,Right upper lobe,,,,,,
+IN Lungs-0565,IN Lungs-0565,SQUAMOUS,71/M,"Features are consistent with non small cell carcinoma, morphology favours squamous cell carcinoma",Right upper lobe,,,,,,
+IN Lungs-0566,IN Lungs-0566,ADENO,63/M,"Features are consistent with poorly differentiated non-small cell carcinoma, favouring adenocarcinoma",Right lower lobe lung ,"CK7-Negative
+CK20-Negative
+TTF1-Positive in lesional cells
+Napsin-Negative
+P40-Negative",0,0,1,0,0
+IN Lungs-0568,IN Lungs-0568,SQUAMOUS,53/M,"Features are consistent with non small cell carcinoma , morphology favours squamous cell carcinoma",Right bronchial biopsy,,,,,,
+IN Lungs-0571,IN Lungs-0571,ADENO,63M,Features are consistent with Mucinous Adenocarcinoma.,Right lung nodule,,,,,,
+IN Lungs-0573,IN Lungs-0573,ADENO,60/M,Features are consistent with Adenocarcinoma (with Lepidic and Acinar Pattern),Right Lung Lower Lobe ,"TTF1 - Positive in the lesional cells 
+Napsin - Positive in the lesional cells 
+P40 - Negative",,,1,1,0
+IN Lungs-0577,IN Lungs-0577,ADENO,45/F,Features are consistent with adenocarcinoma,Right pleura,"TTF1 - Positive in the lesional cells 
+Napsin - Positive in the lesional cells 
+CK7 - Positive in the lesional cells 
+CK20 - Negative in the lesional cells",1,0,1,1,
+IN Lungs-0578,IN Lungs-0578,ADENO,67/F,Features are consistent with Adenocarcinoma,Tracheal Mass,,,,,,
+IN Lungs-0580,IN Lungs-0580,SQUAMOUS,45/M,Features are consistent with Squamous Cell Carcinoma.,Right Upper Lobe lung,"TTF1 - Negative 
+Napsin - Negative 
+P40 - Positive in the lesional cells",,,0,0,1
+IN Lungs-0581,IN Lungs-0581,ADENO,45/F,Features are consistent with pulmonary adenocarcinoma,"Right lung,MSB","TTF1 - Positive in the lesional cells 
+Napsin - Positive in the lesional cells 
+CK7 - Positive in the lesional cells 
+CK20 - Negative in the lesional cells",1,0,1,1,
+IN Lungs-0582,IN Lungs-0582,ADENO,59/M,Features are consistent with Pleural Involvement by Pulmonary Adenocarcinoma,Left Thoracoscopic Pleural Biopsy ,"TTF 1 - Positive in the lesional cells 
+Napsin - Positive in the lesional cells 
+P40 - Negative in the lesional cells",,,1,1,0
+IN Lungs-0587,IN Lungs-0587,SQUAMOUS,60/M,Features are consistent with Non-small Cell Carcinoma Morphology Favours Squamous Cell,Left Upper Lobe Mass ,"TTF1 - Negative and lesional cells 
+Napsin - Negative in lesional cells 
+P40 - Positive in lesional cells",,,0,0,1
+IN Lungs-0588,IN Lungs-0588,SQUAMOUS,70/F,"Features are consistant with Non small cell carcinoma, morphology and IHC favours squamous cell carcinoma.",Left Upper Lobe Mass ,"TTF 1 Negative 
+Napsin Negative 
+P40 - Positive",,,0,0,1
+IN Lungs-0590,IN Lungs-0590,ADENO,73/M,"Features are consistent with Non Small Cell Carcinoma, Favours Adenocarcinoma.",Transbroncheal mucosal from Secondary carcinoma,"TTF1 - Nuclear positivity in the lesional cells 
+Napsin - Patchy positivity in the lesional cells 
+P40 - Negative",,,1,1,0
+IN Lungs-0594,IN Lungs-0594,ADENO,49/M,"Features are consistent with Poorly Differentiated Non small cell Carcinoma, Morphology &IHC
+Results Favour Poorly Differentiated Adenocarcinoma","TTF1 - Positive in lesional cells
+Napsin - Positive in lesional cells
+P40 - Negative in lesional cells ",CT Guided Left upper lobe lung Biopsy,,,1,1,0
+IN Lungs-0596,IN Lungs-0596,SQUAMOUS,58/M,Features are consistent with squamous cell carcinoma,endobronchial biopsy,,,,,,
+IN Lungs-0597,IN Lungs-0597,SQUAMOUS,70/M,features are consistent with non small cell carcinoma morphology  & IHC features favour squamous cell carcinoma,Lung biopsy,"TTF1-Negative in lesional cells
+Napsin A-Negative in lesional cells
+P40-positive in lesional cells",,,0,0,1
+IN Lungs-0598,IN Lungs-0598,ADENO,57/F,Features are consistent with pleural involvement by pulmonary adenocarcinoma,pleural biopsy,"TTF1-Positive
+Napsin- Positive in lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0599,IN Lungs-0599,ADENO,52/M,Features are consistent with metastatic adenocarcinoma,EUS-ENA core biopsy from subcarinal space,"TTF1 - Negative
+Napsin - Negative
+P40 - Negative
+CK7 - Positive in lesional cells
+CK20 – Negative",1,0,0,0,0
+IN Lungs-0600,IN Lungs-0600,ADENO,65/M,Features are consistent with pleural involvement by pulmonary adenocarcinoma,pleural biopsy,"TTF1-Nuclear positivity in lesional cells
+Napsin A-cytoplastmic granular positivity in lesional cells
+p40-Negative",,,1,1,0
+IN Lungs-0603,IN Lungs-0603,ADENO,54/M,"Features are consistent with non small cell carcinoma, morphology IHC features favour pulmonary adenocarcinoma",,,,,,,
+IN Lungs-0604,IN Lungs-0604,ADENO,79/M,"Features are consistent with non small cell carcinoma, IHC favours pulmonary adenocarcinoma",Bronchial biopsy,"TTF1-Nuclear positovity in lesional cells
+NAPSIN A-Cytoplasmic granular positivity in lesional cells
+P40-Negative",,,1,1,0
+IN Lungs-0605,IN Lungs-0605,SQUAMOUS,60/F,"Features are consistent with Poorly Differentiated Non-small cell Carcinoma, IHC favours squamous cell carcinoma",Bronchial biopsy,"TTF1-Negative in lesional cells
+Napsin A-Negative in lesional cells
+p40-Positive in lesional cells",,,0,0,1
+IN Lungs-0607(a),IN Lungs-0607,ADENO,60/M,"Features are consistent with Non Small Cell Carcinoma, Morphology favours Adenocarcinoma.",right lung mass,,,,,,
+IN Lungs-0607(b),IN Lungs-0607,ADENO,60/M,"Features are consistent with Non Small Cell Carcinoma, Morphology favours Adenocarcinoma.",right lung mass,,,,,,
+IN Lungs-0608,IN Lungs-0608,SQUAMOUS,50/M,Features are consistent with Squamous Cell Carcinoma.,Left Lower Alveolus,,,,,,
+IN Lungs-0609,IN Lungs-0609,SQUAMOUS,68/M,Features are consistent with Squamous Cell Carcinoma,Bronchoscopic Biopsy,,,,,,
+IN Lungs-0610,IN Lungs-0610,SQUAMOUS,57/M,"Correlating morphology with clinical features and IHC results, features are consistent with
+Squamous Cell Carcinoma.",Endobronchial Biopsy,"TTF1 – Negative
+Napsin – Negative
+P40 – Positive
+PDL1 (SP263; Ventana) – Positive in 1% of cells
+ALK (D5F3; Ventana) – Negative",,,,,
+IN Lungs-0611,IN Lungs-0611,SQUAMOUS,76/M,Features are consistent with Squamous Cell Carcinoma,"Right Lung, CT Guided Biopsy","TTF1 – Negative
+Napsin – A – Negative
+P40 – Positive",,,,,
+IN Lungs-0612,IN Lungs-0612,SQUAMOUS,63/M,"Correlating morphology with IHC, features are consistent with Squamous Cell Carcinoma.","Left Lung, FOB Biopsy","TTF1 – Negative
+Napsin – A – Negative
+P40 - Positive in lesional cells",,,,,
+IN Lungs-0613,IN Lungs-0613,SQUAMOUS,74/M,"Features are Suggestive of Non-Small Cell Carcinoma, morphology and IHC favours Squamous
+Cell Carcinoma.",CT Guided Biopsy from the Lingular Mass,"TTF1 - Negative
+Napsin - A - Negative
+P40 - Positive in the lesional cells",,,,,
+IN Lungs-0615,IN Lungs-0615,SQUAMOUS,66/M,Features are cnsistent with non small cell carcinoma morphology favours squamous cell carcinoma,Lung biopsy,,,,,,
+IN Lungs-0616,IN Lungs-0616,SQUAMOUS,62/F,Features are consistent with poorly differentiated carcinoma possibility of metastatic squamous cell carcinoma is favoured,Right lower lobe,,,,,,
+IN Lungs-0619,IN Lungs-0619,SQUAMOUS,61/M,Features are consistent with squamous cell carcinoma,endobronchial biopsy,"TTF1-Negative
+Napsin A-Negative
+p40-Positive",,,,,
+IN Lungs-0621,IN Lungs-0621,SQUAMOUS,61/M,Features are consistent with squamous cell carcinoma,UL Lung,"TTF1-Negative
+Napsin A-Negative
+p40-Positive",,,,,
