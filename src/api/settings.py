@@ -27,7 +27,7 @@ AGE_MIN, AGE_MAX = 0, 120
 # range the model is extrapolating, so the response carries a warning.
 TRAINING_AGE_MIN, TRAINING_AGE_MAX = 29, 85
 
-SHORT_DISCLAIMER = "Research and educational prototype only. Not clinically validated."
+SHORT_DISCLAIMER = "prototype."
 DISCLAIMER = (
     "This is an educational and research prototype developed using a small, single-source "
     "dataset. It has not undergone external validation and is not intended for clinical "
