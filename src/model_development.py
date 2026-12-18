@@ -1,8 +1,8 @@
 """
-Stage 5 building blocks: the seven algorithms, the cross-validation folds,
+Model development building blocks: the seven algorithms, the cross-validation folds,
 the metrics, and the cross-validation loop.
 
-Every model is wrapped in make_model_pipeline(), so the Stage 3 preprocessing
+Every model is wrapped in make_model_pipeline(), so the preprocessing
 (imputer, scaler, one-hot encoder) is re-fitted from scratch inside each
 training fold and never sees the validation fold.
 """

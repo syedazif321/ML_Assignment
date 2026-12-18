@@ -1,11 +1,11 @@
 """
-Stage 7 follow-up: why are the test errors concentrated in slides with no markers?
+Follow-up to the final evaluation: why are the test errors concentrated in slides with no markers?
 
 Uses ONLY the development data and the SAVED test predictions
 (reports/final_evaluation/test_predictions.csv). It does not load the test
 features, refit anything on test data or change any model.
 
-    .venv/bin/python src/analyse_marker_availability.py
+    .venv/bin/python src/run_marker_analysis.py
 """
 
 import pandas as pd

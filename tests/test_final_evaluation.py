@@ -1,5 +1,5 @@
 """
-Tests for Stage 7 final evaluation artifacts.
+Tests for the final evaluation artifacts.
 
 These check the saved files. They never load the test FEATURES again: the
 one evaluation on the test set happened in src/run_final_evaluation.py.
@@ -17,7 +17,7 @@ from sklearn.utils.validation import check_is_fitted
 
 from config import (FINAL_EVAL_DIR, MODELS_DIR, PRIMARY_MODEL, SECONDARY_MODEL,
                     TUNED_CONFIG_PATH)
-from data_loading import load_development_data, load_split_assignments
+from data_loading import load_development_data, load_split_labels
 from final_evaluation import file_sha256, model_slug
 from model_development import compute_metrics
 
@@ -38,7 +38,7 @@ def test_primary_and_secondary_are_the_pre_agreed_models():
     assert SECONDARY_MODEL == "Random Forest"
 
 
-def test_saved_model_matches_stage6_configuration(saved):
+def test_saved_model_matches_tuned_configuration(saved):
     name, path, model, meta = saved
     tuned = json.loads(TUNED_CONFIG_PATH.read_text())["models"][name]
     assert meta["hyperparameters"] == tuned
@@ -70,7 +70,7 @@ def test_missing_marker_input_is_handled(saved):
 
 def test_predictions_cover_exactly_the_test_split():
     preds = pd.read_csv(FINAL_EVAL_DIR / "test_predictions.csv", index_col=0)
-    split = load_split_assignments()
+    split = load_split_labels()
     test_ids = set(split.index[split == "test"])
     for name in MODELS:
         ids = set(preds.index[preds["model"] == name])

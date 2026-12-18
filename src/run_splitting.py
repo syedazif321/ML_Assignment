@@ -1,5 +1,5 @@
 """
-Stage 4: create, verify and save the train / validation / test split.
+Create, verify and save the train / validation / test split.
 
 No model is trained and nothing is fitted. Only slide_ids are saved (the
 processed data is not copied). Run from the project root:
@@ -7,7 +7,7 @@ processed data is not copied). Run from the project root:
     .venv/bin/python src/run_splitting.py
 
 Outputs:
-    data/splits/split_assignments.csv     slide_id, case_id, split
+    data/splits/splits.csv     slide_id, case_id, split
     reports/splitting/split_summary.csv   counts per split
     reports/splitting/splitting_report.txt
 """
@@ -17,7 +17,7 @@ import json
 import pandas as pd
 
 from reporting import RunLog
-from config import (GROUP_COLUMN, PROCESSED_DIR, RANDOM_SEED, SPLIT_ASSIGNMENTS_PATH,
+from config import (GROUP_COLUMN, PROCESSED_DIR, RANDOM_SEED, SPLITS_PATH,
                     SPLITS_DIR, SPLITS_REPORT_DIR, TEST_FRACTION, VALIDATION_FRACTION)
 from data_loading import load_processed
 from splitting import make_splits, split_summary
@@ -78,7 +78,7 @@ def main() -> None:
     section("4. SAVING")
     SPLITS_DIR.mkdir(parents=True, exist_ok=True)
     SPLITS_REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame({GROUP_COLUMN: groups, "split": split}).to_csv(SPLIT_ASSIGNMENTS_PATH)
+    pd.DataFrame({GROUP_COLUMN: groups, "split": split}).to_csv(SPLITS_PATH)
     summary.to_csv(SPLITS_REPORT_DIR / "split_summary.csv")
     (SPLITS_DIR / "split_config.json").write_text(json.dumps({
         "method": "StratifiedGroupKFold twice (test fold, then validation fold)",
@@ -89,7 +89,7 @@ def main() -> None:
         "stratify_on": "target (1 = SQUAMOUS)",
         "counts": summary["total samples"].to_dict(),
     }, indent=2))
-    out(f"Saved {SPLIT_ASSIGNMENTS_PATH.relative_to(SPLITS_DIR.parent.parent)} "
+    out(f"Saved {SPLITS_PATH.relative_to(SPLITS_DIR.parent.parent)} "
         f"and split_config.json; report in reports/splitting/")
     _RUN.save(SPLITS_REPORT_DIR / "splitting_report.txt")
 

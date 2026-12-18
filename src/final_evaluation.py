@@ -1,5 +1,5 @@
 """
-Stage 7 building blocks: train the selected models on all development data,
+Final evaluation building blocks: train the selected models on all development data,
 save them, score them on the test set, and analyse the errors.
 """
 
@@ -27,7 +27,7 @@ def model_slug(name: str) -> str:
 
 def train_final_model(name: str, X_dev: pd.DataFrame, y_dev: pd.Series):
     """
-    The exact Stage 6 configuration (read from best_hyperparameters.json),
+    The exact tuned configuration (read from best_hyperparameters.json),
     preprocessing + model fitted on the 250 development slides only.
     """
     pipeline = load_tuned_pipeline(name, TUNED_CONFIG_PATH, RANDOM_SEED)
@@ -45,7 +45,7 @@ def model_metadata(name: str, role: str, pipeline, X_dev: pd.DataFrame, y_dev: p
         "role": role,
         "hyperparameters": saved,
         "random_seed": RANDOM_SEED,
-        "trained_on": "train + validation (Stage 4 split), test set excluded",
+        "trained_on": "train + validation (grouped split), test set excluded",
         "n_training_samples": int(len(X_dev)),
         "n_training_squamous": int(y_dev.sum()),
         "input_features": ALL_FEATURES,

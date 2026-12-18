@@ -54,7 +54,7 @@ def site_laterality(site_text: pd.Series) -> pd.Series:
     """
     'right' / 'left' when the text names exactly one side.
     The lingula exists only in the LEFT lung, so a lingula site without an explicit
-    side is 'left' (Stage 3 decision 2). Otherwise 'unspecified'.
+    side is 'left' (the lingula is part of the left lung). Otherwise 'unspecified'.
     """
     s = site_text.fillna("").str.lower()
     right, left = s.str.contains(r"\bright\b"), s.str.contains(r"\bleft\b")

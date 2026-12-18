@@ -1,7 +1,7 @@
 """
-Tests for the Stage 8 FastAPI service.
+Tests for the FastAPI service.
 
-Uses the real saved Stage 7 models (read-only) and mocked models for error handling.
+Uses the real saved final models (read-only) and mocked models for error handling.
 Never touches the test split.
 
     PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests/test_api.py -q

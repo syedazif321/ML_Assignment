@@ -1,5 +1,5 @@
 """
-Loading the saved Stage 7 pipelines and making predictions with them.
+Loading the saved final pipelines and making predictions with them.
 
 Nothing here trains or changes a model: the .joblib pipelines (fitted
 preprocessing + model) are loaded once and only predict / predict_proba is called.
@@ -113,7 +113,7 @@ class ModelRegistry:
 def build_features(request: PredictionRequest) -> tuple[pd.DataFrame, list[str]]:
     """
     One-row DataFrame in the training column order, plus input warnings.
-    Missing markers become 'not_tested' (the Stage 3 rule; never 'negative').
+    Missing markers become 'not_tested' (never 'negative').
     """
     values = request.model_dump()
     warnings = []

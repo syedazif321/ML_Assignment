@@ -1,5 +1,5 @@
 """
-Tests for Stage 3 cleaning and feature rules. IHC strings are copied from the real
+Tests for cleaning and feature rules. IHC strings are copied from the real
 dataset (slide id in the comment); expected values come from reading the text.
 
     PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests -q

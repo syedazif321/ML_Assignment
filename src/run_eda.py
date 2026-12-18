@@ -1,12 +1,12 @@
 """
-Stage 2: Exploratory Data Analysis (read-only).
+Exploratory data analysis (read-only).
 
 - The raw CSV is never modified, and no row or column is dropped.
 - Helper columns (age, sex, ...) are created on an in-memory copy for plotting only.
 - No model is trained and no preprocessing decision is made here.
 
 Run from the project root:
-    .venv/bin/python src/eda.py
+    .venv/bin/python src/run_eda.py
 
 Outputs:
     reports/figures/eda/*.png   one figure per analysis
@@ -442,7 +442,7 @@ def duplicates(df: pd.DataFrame, raw_cols: list[str]) -> None:
 def diagnosis_analysis(df: pd.DataFrame) -> None:
     section("DIAGNOSIS (analysis only: this column may reveal the target)")
     d = df["Diagnosis"].str.lower()
-    # Typo variants found in Stage 1 are included.
+    # Typo variants found in the raw data are included.
     adeno = d.str.contains(r"\b(?:adeno|adino|aedno|aeno)")
     squam = d.str.contains(r"\b(?:squam|sequam|squom|squuam)")
     named = np.select([adeno & squam, adeno, squam], ["both", "adeno", "squamous"], "neither")

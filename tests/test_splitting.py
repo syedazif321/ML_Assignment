@@ -1,5 +1,5 @@
 """
-Tests for Stage 4 splitting.
+Tests for the train / validation / test split.
 
     PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests -q
 """
@@ -7,9 +7,9 @@ Tests for Stage 4 splitting.
 import pandas as pd
 import pytest
 
-from config import (RANDOM_SEED, SPLIT_ASSIGNMENTS_PATH, TEST_FRACTION,
+from config import (RANDOM_SEED, SPLITS_PATH, TEST_FRACTION,
                     VALIDATION_FRACTION)
-from data_loading import load_processed, load_split, load_split_assignments
+from data_loading import load_processed, load_split, load_split_labels
 from splitting import make_splits
 
 SPLITS = ["train", "validation", "test"]
@@ -59,8 +59,8 @@ def test_reproducible_with_seed_and_changes_with_other_seed(data):
 
 def test_saved_file_matches_fresh_split(data):
     _, _, _, split = data
-    assert SPLIT_ASSIGNMENTS_PATH.exists(), "run src/run_splitting.py first"
-    saved = load_split_assignments()
+    assert SPLITS_PATH.exists(), "run src/run_splitting.py first"
+    saved = load_split_labels()
     assert saved.sort_index().equals(split.sort_index())
 
 

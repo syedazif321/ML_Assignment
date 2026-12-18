@@ -1,5 +1,5 @@
 """
-FastAPI service for the trained ADENO / SQUAMOUS classifiers (Stage 8).
+FastAPI service for the trained ADENO / SQUAMOUS classifiers.
 
 The project's modules (config, preprocessing, ...) are imported as top-level
 modules, and the saved .joblib pipelines refer to them that way (for example

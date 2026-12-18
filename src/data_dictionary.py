@@ -74,7 +74,7 @@ def build_dictionary(X: pd.DataFrame, raw: pd.DataFrame) -> tuple[pd.DataFrame, 
                      "missing": int(X[col].isna().sum()), "model_handling": handling})
     table = pd.DataFrame(rows)
 
-    md = ["# Data dictionary (Stage 3)", "",
+    md = ["# Data dictionary", "",
           f"Rows: {len(X)}  |  Features: {X.shape[1]}  |  "
           "Marker values: structured columns + **approved** IHC-text corrections only "
           "(reports/preprocessing/correction_log.csv)", "",

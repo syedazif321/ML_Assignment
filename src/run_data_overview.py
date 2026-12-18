@@ -1,10 +1,10 @@
 """
-Stage 1: Dataset Understanding (read-only).
+Dataset overview (read-only).
 
 Loads IPD_LUNG 2.csv and inspects it. Nothing is modified, dropped or saved.
 
 Run from the project root:
-    .venv/bin/python src/stage1_dataset_understanding.py
+    .venv/bin/python src/run_data_overview.py
 """
 
 from pathlib import Path

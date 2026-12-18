@@ -1,7 +1,7 @@
 """
-Stage 6 building blocks: search spaces, the selection rule, and nested CV.
+Tuning building blocks: search spaces, the selection rule, and nested CV.
 
-Every candidate is a full Pipeline (Stage 3 preprocessing + model), so the
+Every candidate is a full Pipeline (preprocessing + model), so the
 imputer / scaler / encoder are re-fitted inside every training fold.
 """
 

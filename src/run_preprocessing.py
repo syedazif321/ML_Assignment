@@ -1,5 +1,5 @@
 """
-Stage 3: data cleaning, marker audit + approved corrections, feature engineering.
+Data cleaning, marker audit + approved corrections, feature engineering.
 
 No model is trained, no train/test split is made, and the raw CSV is not modified.
 Learned steps (imputation, scaling, encoding) are only DEFINED (preprocessing.py).

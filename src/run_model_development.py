@@ -1,5 +1,5 @@
 """
-Stage 5: train and compare seven traditional ML algorithms with grouped,
+Train and compare seven traditional ML algorithms with grouped,
 stratified 5-fold cross-validation on train + validation (250 slides).
 
 The test set is NOT loaded. Run from the project root:
@@ -30,7 +30,7 @@ from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 from reporting import RunLog  # noqa: E402
 from config import (CV_N_SPLITS, GROUP_COLUMN, MODEL_COMPARISON_PATH, MODEL_DEV_DIR,  # noqa: E402
                     RANDOM_SEED)
-from data_loading import load_development_data, load_split_assignments  # noqa: E402
+from data_loading import load_development_data, load_split_labels  # noqa: E402
 from model_development import (BASELINE_NAME, METRICS, confusion_counts,  # noqa: E402
                                cross_validate_model, get_baseline, get_models,
                                make_cv_folds, uses_class_weight)
@@ -137,8 +137,8 @@ def main() -> None:
 
     section("1. DEVELOPMENT DATA (train + validation; test set locked)")
     X, y, groups = load_development_data()
-    assignments = load_split_assignments()
-    test_ids = set(assignments.index[assignments == "test"])
+    split_labels = load_split_labels()
+    test_ids = set(split_labels.index[split_labels == "test"])
     out(f"X {X.shape}   ADENO {int((y == 0).sum())}   SQUAMOUS {int((y == 1).sum())}   "
         f"cases {groups.nunique()}")
     check(len(X) == 250, "250 development slides (200 train + 50 validation)")
@@ -159,7 +159,7 @@ def main() -> None:
     out(pd.DataFrame(fold_table).set_index("fold"))
     check((fold_of > 0).all(), "every slide is in exactly one validation fold")
 
-    section("3. TRAINING  (pipeline = Stage 3 preprocessing + model, re-fitted inside every fold)")
+    section("3. TRAINING  (pipeline = preprocessing + model, re-fitted inside every fold)")
     models = get_models(RANDOM_SEED)
     all_models = {**models, BASELINE_NAME: get_baseline()}
     out(pd.DataFrame({"class_weight='balanced'": {n: uses_class_weight(m)

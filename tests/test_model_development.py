@@ -1,5 +1,5 @@
 """
-Tests for Stage 5 model development.
+Tests for model development.
 
     PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests -q
 """
@@ -11,7 +11,7 @@ from sklearn.exceptions import NotFittedError
 from sklearn.utils.validation import check_is_fitted
 
 from config import CV_N_SPLITS, MODEL_COMPARISON_PATH, RANDOM_SEED
-from data_loading import load_development_data, load_split_assignments
+from data_loading import load_development_data, load_split_labels
 from model_development import (BASELINE_NAME, compute_metrics, fit_on_fold, get_models,
                                make_cv_folds, uses_class_weight)
 from preprocessing import make_model_pipeline
@@ -33,7 +33,7 @@ def test_seven_algorithms_and_class_weights():
 
 def test_development_data_excludes_test_set(dev):
     X, _, _, _ = dev
-    split = load_split_assignments()
+    split = load_split_labels()
     assert len(X) == 250
     assert not set(X.index) & set(split.index[split == "test"])
 

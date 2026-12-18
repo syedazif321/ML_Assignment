@@ -2,7 +2,7 @@
 Pydantic request / response schemas.
 
 The allowed category values below are the ones the fitted pipelines learned
-(OneHotEncoder.categories_ of the saved Stage 7 models). predictor.py checks at
+(OneHotEncoder.categories_ of the saved final models). predictor.py checks at
 startup that they still match the loaded models, so they cannot drift apart.
 """
 

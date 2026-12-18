@@ -1,5 +1,5 @@
 """
-Stage 6: hyperparameter tuning of Logistic Regression, SVM, Random Forest and
+Hyperparameter tuning of Logistic Regression, SVM, Random Forest and
 Gradient Boosting, on the 250 train + validation slides only.
 
     .venv/bin/python src/run_tuning.py
@@ -30,7 +30,7 @@ from sklearn.base import clone  # noqa: E402
 from reporting import RunLog  # noqa: E402
 from config import (CV_N_SPLITS, INNER_CV_N_SPLITS, RANDOM_SEED, TUNED_CONFIG_PATH,  # noqa: E402
                     TUNING_DIR)
-from data_loading import load_development_data, load_split_assignments  # noqa: E402
+from data_loading import load_development_data, load_split_labels  # noqa: E402
 from model_development import cross_validate_model, get_models, make_cv_folds  # noqa: E402
 from plot_style import INK, INK_SECONDARY, SINGLE_SERIES, apply_style  # noqa: E402
 from tuning import (TUNED_MODELS, get_tuning_candidates, grid_size,  # noqa: E402
@@ -157,16 +157,16 @@ def main() -> None:
 
     section("1. DATA AND FOLDS (test set locked)")
     X, y, groups = load_development_data()
-    split = load_split_assignments()
+    split = load_split_labels()
     check(len(X) == 250, "250 development slides")
     check(not set(X.index) & set(split.index[split == "test"]), "no test slide loaded")
     folds = make_cv_folds(y, groups, CV_N_SPLITS, RANDOM_SEED)
-    stage5 = pd.read_csv(TUNING_DIR.parent / "model_development" / "cv_folds.csv",
+    saved_folds = pd.read_csv(TUNING_DIR.parent / "model_development" / "cv_folds.csv",
                          index_col="slide_id")["fold"]
     fold_now = pd.Series(0, index=X.index)
     for k, (_, va) in enumerate(folds, start=1):
         fold_now.iloc[va] = k
-    check(fold_now.equals(stage5.loc[X.index]), "folds identical to Stage 5 (slide by slide)")
+    check(fold_now.equals(saved_folds.loc[X.index]), "folds identical to model development (slide by slide)")
 
     candidates = get_tuning_candidates(RANDOM_SEED)
     defaults = get_models(RANDOM_SEED)
@@ -212,7 +212,7 @@ def main() -> None:
                     f"  SQ recall {sub.loc[b, 'mean_test_squamous_recall']:.3f}"
                     f"  AD recall {sub.loc[b, 'mean_test_adeno_recall']:.3f}")
 
-        # -- default and tuned, re-scored with the Stage 5 loop (adds accuracy + OOF checks)
+        # -- default and tuned, re-scored with the model-development loop (adds accuracy + OOF checks)
         tuned_est = clone(estimator).set_params(**strip_prefix(params))
         for version, model in [("default CV", defaults[name]), ("tuned CV (optimistic)", tuned_est)]:
             with warnings.catch_warnings():

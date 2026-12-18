@@ -1,5 +1,5 @@
 """
-Stage 7: final training and the ONE evaluation on the locked test set.
+Final training and the ONE evaluation on the locked test set.
 
 Order (enforced):
   1. train the pre-selected models on the 250 development slides
@@ -37,7 +37,7 @@ from plot_style import INK, INK_SECONDARY, apply_style  # noqa: E402
 FIG_DIR = FINAL_EVAL_DIR / "figures"
 MODELS = {PRIMARY_MODEL: "primary", SECONDARY_MODEL: "secondary"}
 LINE = {PRIMARY_MODEL: dict(color="#257de0", ls="-"), SECONDARY_MODEL: dict(color="#4d4d4d", ls="--")}
-# The settings agreed before the test set was opened (from the Stage 7 instructions).
+# The settings agreed before the test set was opened.
 EXPECTED = {
     PRIMARY_MODEL: {"model__C": 0.03, "model__penalty": "l2"},
     SECONDARY_MODEL: {"model__n_estimators": 300, "model__max_depth": 3, "model__max_features": 0.5,

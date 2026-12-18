@@ -6,7 +6,7 @@
     "model__penalty": "l2"
   },
   "random_seed": 42,
-  "trained_on": "train + validation (Stage 4 split), test set excluded",
+  "trained_on": "train + validation (grouped split), test set excluded",
   "n_training_samples": 250,
   "n_training_squamous": 83,
   "input_features": [

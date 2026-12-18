@@ -1,5 +1,5 @@
 """
-Tests for Stage 6 hyperparameter tuning.
+Tests for hyperparameter tuning.
 
     PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests -q
 """
