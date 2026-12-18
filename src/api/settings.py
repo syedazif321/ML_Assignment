@@ -29,9 +29,7 @@ TRAINING_AGE_MIN, TRAINING_AGE_MAX = 29, 85
 
 SHORT_DISCLAIMER = "prototype."
 DISCLAIMER = (
-    "This is an educational and research prototype developed using a small, single-source "
-    "dataset. It has not undergone external validation and is not intended for clinical "
-    "diagnosis or medical decision-making."
+hh."
 )
 
 NO_MARKER_WARNING = (
