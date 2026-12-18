@@ -1,0 +1,71 @@
+{
+  "model": "Random Forest",
+  "role": "secondary",
+  "hyperparameters": {
+    "model__max_depth": 3,
+    "model__max_features": 0.5,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 10,
+    "model__n_estimators": 300
+  },
+  "random_seed": 42,
+  "trained_on": "train + validation (Stage 4 split), test set excluded",
+  "n_training_samples": 250,
+  "n_training_squamous": 83,
+  "input_features": [
+    "age",
+    "sex",
+    "site_group",
+    "site_laterality",
+    "site_lobe",
+    "ttf1_status",
+    "napsin_a_status",
+    "p40_status"
+  ],
+  "encoded_features": [
+    "numeric__age",
+    "categorical__sex_female",
+    "categorical__sex_male",
+    "categorical__site_group_airway_hilar",
+    "categorical__site_group_lung",
+    "categorical__site_group_other_or_unknown",
+    "categorical__site_group_pleura_or_lymph_node",
+    "categorical__site_laterality_left",
+    "categorical__site_laterality_right",
+    "categorical__site_laterality_unspecified",
+    "categorical__site_lobe_lower",
+    "categorical__site_lobe_middle",
+    "categorical__site_lobe_unknown",
+    "categorical__site_lobe_upper",
+    "markers__ttf1_status_negative",
+    "markers__ttf1_status_not_tested",
+    "markers__ttf1_status_positive",
+    "markers__napsin_a_status_negative",
+    "markers__napsin_a_status_not_tested",
+    "markers__napsin_a_status_positive",
+    "markers__p40_status_negative",
+    "markers__p40_status_not_tested",
+    "markers__p40_status_positive"
+  ],
+  "classes": {
+    "0": "ADENO",
+    "1": "SQUAMOUS"
+  },
+  "positive_class": "SQUAMOUS",
+  "decision_threshold": 0.5,
+  "training_data_sha256": {
+    "X.csv": "3330a7c249bbf9796b89aa8c1993fd1828eb979f27f511558b8c635806f46e8b",
+    "y.csv": "e5d154a2063017e372ead3149416013e38e9cd728f18f35dd3c028fd8ea34f4c",
+    "groups.csv": "832710d4b63d6f07cc8bd5925645fe58f2a130b3390b18ef63c1fff8280ce05c"
+  },
+  "versions": {
+    "python": "3.10.12",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "joblib": "1.6.0"
+  },
+  "intended_use": "Educational / research prototype. Not clinically validated.",
+  "model_file": "final_random_forest.joblib",
+  "model_file_sha256": "e73370f5eb468a2a41803f0106fb38cb46af1026b46baa5e65ddc7a26dab7120"
+}

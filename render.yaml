@@ -1,0 +1,15 @@
+# Render Blueprint: one free web service running the FastAPI app.
+# Render clones the GitHub repository, installs requirements.txt and starts Uvicorn
+# on the port Render assigns ($PORT), listening on all interfaces (0.0.0.0).
+services:
+  - type: web
+    name: lung-subtype-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health          # Render only routes traffic once the model has loaded
+    autoDeploy: false                 # deploy manually; no surprise redeploys on push
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.12                # same Python the models were saved with

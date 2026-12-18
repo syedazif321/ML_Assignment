@@ -1,0 +1,53 @@
+# --- Python, tooling, editors
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+
+# --- Secrets: environment files, credentials, keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets/
+
+# --- Patient-level data: never commit or deploy
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.zip
+data/
+
+# --- Generated reports: contain per-slide predictions, IHC text and audit logs.
+#     Only the written summary report is shared.
+reports/*
+!reports/final_project_report.md
+
+# --- Model files: only the two final pipelines are kept (needed by the API)
+*.joblib
+*.pkl
+!models/final_logistic_regression.joblib
+!models/final_random_forest.joblib
+
+# --- Temporary files
+*.tmp
+*.log
+tmp/

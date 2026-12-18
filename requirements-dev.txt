@@ -1,0 +1,5 @@
+# Extra packages for re-running the training pipeline, the figures and the tests.
+-r requirements.txt
+matplotlib==3.10.9
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,11 @@
+# Runtime dependencies of the API (what Render installs).
+# Versions are pinned to the environment the models were trained and saved in:
+# the .joblib pipelines must be loaded with the same scikit-learn version (1.7.2).
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+scikit-learn==1.7.2
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+joblib==1.6.0
